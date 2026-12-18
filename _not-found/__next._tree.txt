@@ -1,0 +1,5 @@
+:HL["/patrimonio/_next/static/chunks/0z4vcmpcmmoib.css","style"]
+:HL["/patrimonio/icon-192.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"sd4TvZKEqiqGbfkthXaeD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
